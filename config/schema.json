@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CodexChat Config",
+  "type": "object",
+  "required": ["app", "paths", "policy", "discord", "codex"],
+  "properties": {
+    "app": {
+      "type": "object",
+      "required": ["name", "adminPort", "adminBind"],
+      "properties": {
+        "name": { "type": "string" },
+        "adminPort": { "type": "integer", "minimum": 1 },
+        "adminBind": { "type": "string" }
+      }
+    },
+    "paths": { "type": "object" },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "runTimeoutSeconds": { "type": "integer", "minimum": 1 },
+        "outputLimitBytes": { "type": "integer", "minimum": 16384, "maximum": 50000000, "default": 1000000 }
+      }
+    },
+    "discord": {
+      "type": "object",
+      "required": ["enabled", "tokenRef", "clientId", "guildId", "allowedGuilds", "allowedChannels", "allowedUsers"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "tokenRef": { "type": "string" },
+        "clientId": { "type": "string" },
+        "guildId": { "type": "string" },
+        "allowedGuilds": { "type": "array", "items": { "type": "string" } },
+        "allowedChannels": { "type": "array", "items": { "type": "string" } },
+        "allowedUsers": { "type": "array", "items": { "type": "string" } },
+        "textFallback": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean", "default": true },
+            "pollIntervalMs": { "type": "integer", "minimum": 1000, "maximum": 300000, "default": 10000 },
+            "initialLookbackMs": { "type": "integer", "minimum": 0, "maximum": 300000, "default": 2000 },
+            "maxSeenMessages": { "type": "integer", "minimum": 100, "maximum": 50000, "default": 1000 }
+          }
+        }
+      }
+    },
+    "codex": { "type": "object" }
+  }
+}

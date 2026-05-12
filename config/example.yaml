@@ -1,0 +1,55 @@
+# CodexChat user config example
+# Copy to ~/.codexchat/config.yaml and edit ids/allowlists.
+# Never put a Discord bot token in this file. Store it in macOS Keychain:
+#   printf '<discord-bot-token>' | npx --yes pnpm@9.15.4 codexchat secret-set codexchat.discord.token
+
+app:
+  name: CodexChat
+  adminPort: 4767
+  adminBind: 127.0.0.1
+
+paths:
+  dataDir: "~/Library/Application Support/CodexChat"
+  logDir: "~/Library/Logs/CodexChat"
+  configFile: "~/.codexchat/config.yaml"
+
+policy:
+  defaultRisk: deny
+  maxConcurrentRuns: 1
+  runTimeoutSeconds: 1800
+  outputLimitBytes: 1000000
+  requireApprovalRiskAtLeast: R3
+  autoPush: false
+  autoMerge: false
+  autoPR: false
+  deniedPaths:
+    - ~/.ssh
+    - ~/.aws
+    - ~/.gnupg
+    - ~/.docker
+    - ~/.kube
+    - ~/Library/Application Support/Google/Chrome
+    - ~/Library/Application Support/Firefox
+    - /etc
+
+discord:
+  enabled: true
+  tokenRef: codexchat.discord.token
+  clientId: "123456789012345678"
+  guildId: "123456789012345678"
+  allowedGuilds:
+    - "123456789012345678"
+  allowedChannels:
+    - "123456789012345678"
+  allowedUsers:
+    - "123456789012345678"
+  textFallback:
+    enabled: true
+    pollIntervalMs: 10000
+    initialLookbackMs: 2000
+    maxSeenMessages: 1000
+
+codex:
+  command: codex
+  model: ""
+  sandbox: macos-constrained

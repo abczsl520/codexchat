@@ -1,0 +1,32 @@
+# Runtime/local state
+.codexchat/
+.openclaw/
+.agent-state/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+coverage/
+.nyc_output/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Package manager/cache noise
+node_modules/
+.pnpm-store/
+.turbo/
+
+# Build artifacts are controlled by package.json files whitelist.

@@ -1,0 +1,43 @@
+app:
+  name: CodexChat
+  adminPort: 4767
+  adminBind: 127.0.0.1
+paths:
+  dataDir: "~/Library/Application Support/CodexChat"
+  logDir: "~/Library/Logs/CodexChat"
+  configFile: "~/.codexchat/config.yaml"
+policy:
+  defaultRisk: deny
+  maxConcurrentRuns: 1
+  runTimeoutSeconds: 1800
+  outputLimitBytes: 1000000
+  requireApprovalRiskAtLeast: R3
+  autoPush: false
+  autoMerge: false
+  autoPR: false
+  deniedPaths:
+    - ~/.ssh
+    - ~/.aws
+    - ~/.gnupg
+    - ~/.docker
+    - ~/.kube
+    - ~/Library/Application Support/Google/Chrome
+    - ~/Library/Application Support/Firefox
+    - /etc
+discord:
+  enabled: false
+  tokenRef: codexchat.discord.token
+  clientId: ""
+  guildId: ""
+  allowedGuilds: []
+  allowedChannels: []
+  allowedUsers: []
+  textFallback:
+    enabled: true
+    pollIntervalMs: 10000
+    initialLookbackMs: 2000
+    maxSeenMessages: 1000
+codex:
+  command: codex
+  model: ""
+  sandbox: macos-constrained

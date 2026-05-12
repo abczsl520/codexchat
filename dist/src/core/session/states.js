@@ -1,0 +1,26 @@
+export const RUN_STATES = [
+    "CREATED",
+    "PENDING",
+    "PREFLIGHT",
+    "AWAITING_APPROVAL",
+    "QUEUED",
+    "STARTING",
+    "RUNNING",
+    "AWAITING_RUNTIME_APPROVAL",
+    "TESTING",
+    "RESULT_READY",
+    "PR_CREATED",
+    "COMPLETED",
+    "FAILED",
+    "CANCELLED",
+    "EXPIRED",
+];
+export const APPROVAL_STATES = [
+    "REQUESTED",
+    "NOTIFIED",
+    "APPROVED",
+    "DENIED",
+    "EXPIRED",
+    "SUPERSEDED",
+    "APPLIED",
+];

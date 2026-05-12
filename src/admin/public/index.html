@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodexChat Admin</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">macOS Foundation Release</p>
+        <h1>CodexChat Gateway</h1>
+        <p>Local-first Discord gateway for Codex.</p>
+        <div id="service-health" class="health-strip">Loading service health...</div>
+      </section>
+      <section class="grid">
+        <article class="card"><h2>Status</h2><pre id="status">Loading...</pre></article>
+        <article class="card"><h2>Service Health</h2><pre id="health-json">Loading...</pre></article>
+        <article class="card">
+          <div class="row heading-row"><h2>Recent Runs</h2><button id="run-smoke" type="button">Run service smoke</button></div>
+          <div id="runs" class="stack">Loading...</div>
+        </article>
+        <article class="card"><h2>Approvals</h2><div id="approvals" class="stack">Loading...</div></article>
+        <article class="card"><h2>Run Events</h2><pre id="events">Click a run to inspect events.</pre></article>
+        <article class="card"><h2>Audit Log</h2><div id="audit" class="stack">Loading...</div></article>
+        <article class="card"><h2>Doctor</h2><pre id="doctor">Loading...</pre></article>
+        <article class="card"><h2>Safe Config</h2><pre id="config">Loading...</pre></article>
+        <article class="card"><h2>Policy Demo</h2><pre id="policy">Loading...</pre></article>
+      </section>
+    </main>
+    <script src="/assets/app.js" type="module"></script>
+  </body>
+</html>
