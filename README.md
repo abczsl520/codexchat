@@ -22,6 +22,16 @@ Foundation is working end-to-end on macOS:
 
 ## Quick Start
 
+Install from npm:
+
+```bash
+npm install -g codexchat
+codexchat init
+codexchat doctor
+```
+
+Run from source:
+
 ```bash
 npx --yes pnpm@9.15.4 install
 npx --yes pnpm@9.15.4 codexchat init
@@ -30,7 +40,7 @@ npx --yes pnpm@9.15.4 service:install
 npx --yes pnpm@9.15.4 service:status
 ```
 
-Manual run:
+Manual source run:
 
 ```bash
 npx --yes pnpm@9.15.4 start -- --agent codex
@@ -123,9 +133,9 @@ npx --yes pnpm@9.15.4 exec tsx src/cli/index.ts release-readiness
 
 The readiness check validates required release docs, config examples, quality scripts, package metadata, package contents posture, and committed secret patterns. `pack:check` runs `npm pack --dry-run` and verifies required package files plus forbidden runtime/secret patterns. `release:check` includes both readiness and pack audit.
 
-The package is now in publishable posture (`private=false`). Before an actual `npm publish`, rerun the full release checklist and confirm package ownership/name availability in the target npm registry.
+The package is published on npm as `codexchat@0.0.1-foundation.0`; `latest` currently points to this version. Before the next release, bump the version, rerun the full release checklist, and run `npm publish --dry-run` before publishing.
 
-See `CHANGELOG.md` and `docs/RELEASE_CHECKLIST.md` before any public release. Rotate the Discord bot token first if it was ever pasted into chat, screenshots, issues, shell history, or logs.
+See `CHANGELOG.md` and `docs/RELEASE_CHECKLIST.md` before any future public release. Rotate the Discord bot token if it was ever pasted into chat, screenshots, issues, shell history, or logs.
 
 ## Why CodexChat?
 

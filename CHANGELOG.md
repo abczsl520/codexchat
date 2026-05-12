@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.0.1-foundation.0 - Foundation Release Candidate
+## 0.0.1-foundation.0 - Foundation Release
 
-This is the macOS-first Foundation release candidate for CodexChat.
+This is the macOS-first Foundation release for CodexChat.
 
 ### Added
 
@@ -50,8 +50,8 @@ This is the macOS-first Foundation release candidate for CodexChat.
 ### Release notes
 
 - `package.json.private=false` after maintainer approval, so the package is in publishable posture.
-- Before an actual `npm publish`, confirm package ownership/name availability in the target npm registry.
-- Rotate the Discord bot token before public release if it was ever posted in chat, screenshots, issues, shell history, or logs.
+- Published to npm as `codexchat@0.0.1-foundation.0`; `latest` points to this version.
+- Rotate the Discord bot token after public release if it was ever posted in chat, screenshots, issues, shell history, or logs.
 - Foundation release is not a SaaS runner, not multi-tenant, and not a public-internet Admin UI.
 
 ### Verified gates
