@@ -91,6 +91,6 @@ function message(id, channelId) {
         guild_id: "guild_smoke",
         content: `/codexchat status ${id}`,
         timestamp: new Date(Number(id)).toISOString(),
-        author: { id: "user_allowed", bot: false, username: "用户" },
+        author: { id: "user_allowed", bot: false, username: "user_a" },
     };
 }
